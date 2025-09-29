@@ -5,7 +5,7 @@ Dự định ban đầu của nhóm khi tạo khảo sát thì sẽ thu thập k
 
 Từ những phản hồi nhận được (55 phản hồi). Nhóm đánh giá rằng mức dữ liệu đã đủ ổn định và khách quan để có thể phân tích. Từ đó, có được những dữ liệu cần thiết để đưa ra các nhận xét cần thiết cho ứng dụng "Tạo list Nhạc dựa theo Mood". Dưới đây là các dữ liệu mà nhóm đã thu thập được sau tổng cộng 2 tuần gửi khảo sát.
 
-## Kết quả tổng quan
+## 2. Kết quả tổng quan
 
 Thông qua 55 lượt phản hồi của khảo sát thì có thể thấy được những thông tin cần thiết để chắt lọc, từ đó tạo ra được 1 mô hình rõ ràng về việc nghe nhạc trong cuộc sống và vì sao mọi người cần có một ứng dụng để có thể có trải nghiệm tuyệt vời hơn khi nghe nhạc.
 
@@ -24,8 +24,15 @@ Thói quen nghe nhạc có thời lượng lâu (khoảng 2 tiếng trở lên) 
 <img width="920" height="350" alt="image" src="https://github.com/user-attachments/assets/be915626-edf4-43bc-ba57-f81ec6a87e8b" />
 
 Điểm dễ dàng có thể nhận thấy rằng rất nhiều người có sự khó khăn nhất định khi 40% người phản hồi cho điểm số 1 (vô cùng khó khăn) và 50.9% số người trả lời cho ra điểm 2 (bình thường) và chỉ có 9.1% trong số đó cho rằng họ không gặp bất tiện trong việc lựa chọn ra playlist thích hợp cho bản thân khi nghe nhạc cho thấy tiềm năng để phát triển một công cụ tạo playlist nhạc cần thiết cho cơ số người dùng trên.
+
 Đồng thời, dù 60% cho rằng họ chỉ mất dưới 5 phút, nhưng vẫn có tới 40% còn lại mất từ 5 phút trở lên, thậm chí có người mất hơn 15 phút để chọn playlist. Những con số này chứng tỏ việc lựa chọn playlist phù hợp với mood/hoạt động vẫn còn gây ra sự bất tiện cho người dùng. Vì vậy, một ứng dụng di động có khả năng tự động gợi ý hoặc tạo playlist dựa trên tâm trạng hiện tại sẽ giải quyết được nhu cầu thực tế này và mang lại trải nghiệm nghe nhạc thuận tiện hơn.
 
+<img width="947" height="443" alt="image" src="https://github.com/user-attachments/assets/f95b35c4-137b-4a97-96ce-8ab3e691f8fe" />
 
+Kết quả khảo sát cho thấy phần lớn người tham gia (hơn 87%) vẫn gặp khó khăn khi tìm playlist phù hợp với tâm trạng trên các ứng dụng nhạc hiện nay. Điều này phản ánh một thực tế rằng nhu cầu cá nhân hóa trải nghiệm nghe nhạc vẫn chưa được đáp ứng trọn vẹn. Khi người dùng phải mất thêm thời gian hoặc nỗ lực để chọn lựa, trải nghiệm nghe nhạc của họ có thể bị gián đoạn. Từ đây có thể thấy tiềm năng cho những giải pháp hỗ trợ tốt hơn trong việc kết nối âm nhạc với cảm xúc và hoạt động của người dùng.
+
+<img width="953" height="449" alt="image" src="https://github.com/user-attachments/assets/025d329e-a780-4071-9812-25f8b7115c57" />
+
+Từ dữ liệu khảo sát có thể thấy YouTube Music (76,4%) và Spotify (49,1%) là hai nền tảng nghe nhạc phổ biến nhất đối với người tham gia. Đây đều là những ứng dụng lớn, có thư viện nhạc phong phú và tính năng gợi ý thông minh. Tuy nhiên, như các kết quả trước đã phản ánh, phần lớn người dùng vẫn cảm thấy khó khăn trong việc tìm playlist phù hợp với tâm trạng hoặc hoạt động của mình. Điều này cho thấy ngay cả những nền tảng nhạc hàng đầu cũng chưa thực sự đáp ứng trọn vẹn nhu cầu cá nhân hóa. Từ đó có thể rút ra insight rằng người dùng mong muốn một trải nghiệm nghe nhạc không chỉ dựa trên thói quen nghe cũ, mà còn cần linh hoạt và gắn liền với cảm xúc tức thời của họ.
 
 
