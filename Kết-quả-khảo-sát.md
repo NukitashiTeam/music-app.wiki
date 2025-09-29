@@ -17,7 +17,9 @@ Có thể thấy dù đã mở rộng số người tham gia cũng như đa dạ
 
 Thói quen nghe nhạc có thời lượng lâu (khoảng 2 tiếng trở lên) trong ngày cũng chiếm đa số trong các phản hồi được nhận. Ngoài ra cũng có nhiều người có thói quen nghe nhạc không nhiều trải dài từ khoảng dưới 30 phút cho đến khoảng dưới 2 tiếng 1 ngày cho thấy thói quen nghe nhạc của mỗi người là khác nhau và có sự phân hóa đa dạng, nhưng vẫn cho thấy mức độ cần thiết của việc nghe nhạc trong cuộc sống thường nhật.
 
-# 1. Phân tích Insights và phân tích chi tiết dữ liệu biểu đồ
+# II. Phân tích Insights và phân tích chi tiết dữ liệu biểu đồ
+
+## 1. Pain point và mức độ nghiêm trọng rút ra từ vấn đề trên.
 
 <img width="930" height="438" alt="image" src="https://github.com/user-attachments/assets/92276b1a-dd64-429a-a1a0-553aa2cb0ff9" />
 
@@ -34,5 +36,24 @@ Kết quả khảo sát cho thấy phần lớn người tham gia (hơn 87%) v�
 <img width="953" height="449" alt="image" src="https://github.com/user-attachments/assets/025d329e-a780-4071-9812-25f8b7115c57" />
 
 Từ dữ liệu khảo sát có thể thấy YouTube Music (76,4%) và Spotify (49,1%) là hai nền tảng nghe nhạc phổ biến nhất đối với người tham gia. Đây đều là những ứng dụng lớn, có thư viện nhạc phong phú và tính năng gợi ý thông minh. Tuy nhiên, như các kết quả trước đã phản ánh, phần lớn người dùng vẫn cảm thấy khó khăn trong việc tìm playlist phù hợp với tâm trạng hoặc hoạt động của mình. Điều này cho thấy ngay cả những nền tảng nhạc hàng đầu cũng chưa thực sự đáp ứng trọn vẹn nhu cầu cá nhân hóa. Từ đó có thể rút ra insight rằng người dùng mong muốn một trải nghiệm nghe nhạc không chỉ dựa trên thói quen nghe cũ, mà còn cần linh hoạt và gắn liền với cảm xúc tức thời của họ.
+
+<img width="954" height="439" alt="image" src="https://github.com/user-attachments/assets/56e7554a-e7e4-49ca-956b-427a6b58865b" />
+
+Dữ liệu cho thấy người dùng thường nghe nhạc trong nhiều bối cảnh khác nhau: 81,8% vào thời gian rảnh, 74,5% khi học tập/làm việc, 40% khi tập thể thao hoặc lúc không vui, và một tỷ lệ đáng kể trước khi ngủ hoặc khi di chuyển. Điều này phản ánh rằng nhu cầu nghe nhạc không chỉ đơn thuần để giải trí, mà còn gắn liền với nhiều hoạt động và trạng thái cảm xúc trong ngày. Chính sự đa dạng về ngữ cảnh này khiến việc tìm playlist phù hợp trở thành một thách thức, đồng thời cho thấy sự cần thiết của những trải nghiệm nghe nhạc có khả năng điều chỉnh và gợi ý playlist linh hoạt theo từng tình huống cụ thể.
+
+<img width="938" height="422" alt="image" src="https://github.com/user-attachments/assets/0eff1075-c33d-40fb-9b56-64ad30791606" />
+
+Khi khảo sát về tiêu chí chọn nhạc, đa số người tham gia quan tâm đến năng lượng/tempo (67,3%), thể loại (61,8%), và lời bài hát/chủ đề (58,2%), trong khi yếu tố nghệ sĩ hay ban nhạc chỉ đứng sau với 49,1%. Điều này cho thấy người nghe không chỉ tìm kiếm sự quen thuộc từ nghệ sĩ, mà họ còn mong muốn âm nhạc phản ánh đúng nhịp điệu, cảm xúc và thông điệp mà họ cần ở từng thời điểm. Chính sự ưu tiên này một lần nữa khẳng định nhu cầu về những playlist có khả năng kết nối trực tiếp với tâm trạng và bối cảnh của người nghe, thay vì chỉ dựa trên thói quen hoặc tên tuổi nghệ sĩ.
+
+<img width="943" height="429" alt="image" src="https://github.com/user-attachments/assets/5286fa34-9ef6-4928-bbb3-c5cde2e4c562" />
+
+Dữ liệu khảo sát cho thấy Pop và Lo-fi là hai thể loại nhạc được lựa chọn nhiều nhất, phản ánh rõ ràng xu hướng và nhu cầu của người nghe. Từ đó có thể rút ra một số điểm đáng chú ý:
+
+* Pop (69,1%): Thể loại nhạc phổ biến nhất, gắn liền với giới trẻ, mang tính giải trí cao và luôn cập nhật xu hướng. Điều này cho thấy nhóm người dùng trẻ tuổi có nhu cầu lớn trong việc tìm playlist nhanh chóng, hợp thị hiếu.
+
+* Lo-fi (50,9%): Thể loại thường được chọn để học tập, làm việc hoặc thư giãn. Đây là minh chứng rõ ràng rằng âm nhạc đóng vai trò hỗ trợ tinh thần, đặc biệt với những ai thường xuyên chịu áp lực hoặc chạy deadline.
+
+Từ hai yếu tố trên, có thể thấy người trẻ và nhóm thường tìm kiếm sự thư giãn, tập trung là đối tượng lý tưởng để hướng đến khi xây dựng trải nghiệm nghe nhạc cá nhân hóa.
+
 
 
