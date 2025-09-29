@@ -131,20 +131,20 @@ Dựa trên kết quả, ứng dụng cần được định vị rõ ràng như
 
 * Giai đoạn 1 (MVP – Minimum Viable Product): Tập trung vào trải nghiệm cá nhân hóa trực tiếp và nhanh chóng. Các tính năng cốt lõi gồm:
 
-**  Tạo playlist tự động theo mood chỉ bằng một nút bấm.
+> Tạo playlist tự động theo mood chỉ bằng một nút bấm.
 
-**  Cân bằng giữa mood và sở thích cá nhân khi gợi ý bài hát.
+> Cân bằng giữa mood và sở thích cá nhân khi gợi ý bài hát.
 
-**  Hệ thống Like/Dislike để huấn luyện thuật toán đề xuất.
+> Hệ thống Like/Dislike để huấn luyện thuật toán đề xuất.
 
-**  Lưu playlist cá nhân để người dùng có không gian âm nhạc riêng.
+> Lưu playlist cá nhân để người dùng có không gian âm nhạc riêng.
 
 * Giai đoạn 2 (Mở rộng): Sau khi có lượng người dùng ổn định, phát triển thêm:
 
-** Tính năng chia sẻ playlist với bạn bè để tăng tính kết nối cộng đồng.
+> Tính năng chia sẻ playlist với bạn bè để tăng tính kết nối cộng đồng.
 
-** Gợi ý playlist cho các ngữ cảnh đặc thù (ví dụ: học tập, tập luyện thể thao, đi làm).
+> Gợi ý playlist cho các ngữ cảnh đặc thù (ví dụ: học tập, tập luyện thể thao, đi làm).
 
-** Mở rộng sang các cơ chế gợi ý nâng cao (AI dự đoán mood qua hành vi sử dụng).
+> Mở rộng sang các cơ chế gợi ý nâng cao (AI dự đoán mood qua hành vi sử dụng).
 
 Tóm lại, thay vì chỉ là một ứng dụng nghe nhạc đơn thuần, sản phẩm cần được định vị như một “trợ lý âm nhạc thông minh, trung lập và cá nhân hóa”, giúp người dùng vừa thư giãn, vừa có trải nghiệm phù hợp với tâm trạng và gu âm nhạc của riêng mình. Đây sẽ là điểm khác biệt cốt lõi để ứng dụng cạnh tranh với các nền tảng nghe nhạc phổ biến hiện nay.
