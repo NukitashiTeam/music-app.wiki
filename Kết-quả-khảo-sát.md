@@ -17,7 +17,7 @@ Có thể thấy dù đã mở rộng số người tham gia cũng như đa dạ
 
 Thói quen nghe nhạc có thời lượng lâu (khoảng 2 tiếng trở lên) trong ngày cũng chiếm đa số trong các phản hồi được nhận. Ngoài ra cũng có nhiều người có thói quen nghe nhạc không nhiều trải dài từ khoảng dưới 30 phút cho đến khoảng dưới 2 tiếng 1 ngày cho thấy thói quen nghe nhạc của mỗi người là khác nhau và có sự phân hóa đa dạng, nhưng vẫn cho thấy mức độ cần thiết của việc nghe nhạc trong cuộc sống thường nhật.
 
-# Phân tích Insights và phân tích chi tiết dữ liệu biểu đồ
+# 1. Phân tích Insights và phân tích chi tiết dữ liệu biểu đồ
 
 <img width="930" height="438" alt="image" src="https://github.com/user-attachments/assets/92276b1a-dd64-429a-a1a0-553aa2cb0ff9" />
 
