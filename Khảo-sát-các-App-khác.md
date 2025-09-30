@@ -79,7 +79,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Các bước tạo playlist khá đơn giản 
 ### Điểm yếu:
 
-## Audiomach: 
+## Audiomack: 
 
 <img width="192" height="195" alt="image" src="https://github.com/user-attachments/assets/e054a3b8-c03c-4b41-b717-6d75196bc5e2" />
 
@@ -91,9 +91,22 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
   <img src="https://github.com/user-attachments/assets/4ee169e0-d79a-4a6a-ae79-e37e96d86f27" height="350" hspace="10"/>
 </p>
 
+### Điểm mạnh: 
+
+* Đầy đủ và đa dạng các chức năng cần có cho một app nghe nhạc.
+* Có chức năng tạo playlist nhanh gọn và hợp lý
+* Có các playlist sẵn có theo tâm trạng người nghe để dễ dàng lựa chọn.
+
+### Điểm yếu:
+
+* Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
+* Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
+
+
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
 |-----------------------|-----------------------------|---------------------------------|------------------------------|-----------------------------|--------------------------|----------------------------------|---------------------------------------|
 | Nhaccuatui            | Trung bình                  | 4                               | 3                            | Hạn chế                     | Trung bình               | Miễn phí        | Tính năng “theo mood” hoặc “recommendation” chưa tinh vi  |
-| Audiomack            | Khá                  | 3                               | 2                            | Hạn chế                     | Trung bình               | Miễn phí        | Tính năng “theo mood” nằm ở vị trí không rõ ràng, không được đề cập rõ ràng trong hệ thống  |
+| Audiomack            | Khá                  | 3                               | 2                            | Hạn chế                    | Trung bình               | Miễn phí        | Tính năng “theo mood” nằm ở vị trí không rõ ràng, không được đề cập rõ ràng trong hệ thống  |
+| SoundCloud           | Tốt                  | 4                             | 5                         | Đầy đủ                  | Trung bình               | Miễn phí        | Đem lại cảm giác đơn giản, tiết kiệm thời gian, dễ sử dụng do tập trung vào các yếu tổ quan trọng, nhưng vẫn chưa tạo ra được playlist ngẫu nhiên theo mood đã chọn |
 
 
