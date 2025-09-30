@@ -72,7 +72,10 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Lý do: Đo xem app có giữ chân người dùng quay lại thường xuyên không (playlist mới, gợi ý mới).
 
 
-| Giải pháp   | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác| Khả năng tiết kiệm thời gian| Khả năng chia sẻ & kết nối| Mức độ duy trì hứng thú người dùng| Ưu điểm nổi bật| Hạn chế|
-|-------------|-------------|-------------|
-| Nội dung 1  | Nội dung 2  | Nội dung 3  |4| 5| 6| 7|
-| Nội dung 4  | Nội dung 5  | Nội dung 6  |8| 9| 10| 11|
+| Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú |
+|-----------------------|-----------------------------|---------------------------------|------------------------------|-----------------------------|--------------------------|
+| Spotify               | Cao                         | 5                               | 5                            | Đầy đủ                      | Cao                      |
+| Nhaccuatui            | Trung bình                  | 4                               | 3                            | Hạn chế                     | Trung bình               |
+| Zing MP3              | Trung bình                  | 4                               | 4                            | Đầy đủ                      | Trung bình               |
+| App của bạn (dự kiến) | Cao                         | 5                               | 5                            | Đầy đủ                      | Cao                      |
+
