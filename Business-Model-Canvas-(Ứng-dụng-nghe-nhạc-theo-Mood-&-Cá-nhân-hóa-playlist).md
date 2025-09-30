@@ -229,4 +229,8 @@ Người dùng, đặc biệt là nhóm trẻ tuổi và thường xuyên nghe n
 ## 9.3. Khả năng hợp tác lâu dài
 
 * Nếu có lượng người dùng ổn định, có thể tìm các đối tác nhỏ trong môi trường sinh viên để tài trợ hoặc hợp tác truyền thông.
+| Cột 1       | Cột 2       | Cột 3       |
+|-------------|-------------|-------------|
+| Nội dung 1  | Nội dung 2  | Nội dung 3  |
+| Nội dung 4  | Nội dung 5  | Nội dung 6  |
 
