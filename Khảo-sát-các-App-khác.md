@@ -102,6 +102,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
 * Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
 
+# 2.4. Báo cáo nghiên cứu thị trường
 
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
 |-----------------------|-----------------------------|---------------------------------|------------------------------|-----------------------------|--------------------------|----------------------------------|---------------------------------------|
