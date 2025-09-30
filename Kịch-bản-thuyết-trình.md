@@ -68,7 +68,9 @@ Kết quả khảo sát cho thấy 67,3% người dùng đánh giá cao tính n�
 
 Trong bức tranh tổng thể, việc phát triển hệ thống gợi ý thông minh kết hợp với khả năng lưu playlist chính là chìa khóa để cân bằng giữa khám phá và lưu giữ. Đây cũng là hướng đi phù hợp với xu hướng thực tế, khi người dùng trẻ ngày càng tìm kiếm trải nghiệm âm nhạc vừa mới mẻ, vừa phản chiếu cá tính riêng của mình.
 
+### Kết luận
 
+Từ các dữ liệu khảo sát trên, có thể thấy bốn vấn đề đặt ra đều có cơ sở thực tế rõ ràng: người dùng mất thời gian chọn nhạc, bối rối khi lựa chọn phong cách để thư giãn, mong muốn sự cân bằng giữa mood và sở thích cá nhân, và cảm thấy nhàm chán với playlist quen thuộc. Những kết quả này cho thấy nhu cầu về một ứng dụng âm nhạc không chỉ dừng lại ở phát nhạc đơn thuần, mà cần trở thành công cụ thông minh, linh hoạt trong gợi ý, cá nhân hóa và làm mới trải nghiệm. Đây chính là tiền đề quan trọng để nhóm phát triển một giải pháp đáp ứng đa dạng ngữ cảnh sử dụng và cảm xúc của người nghe.
 
 # **4. Nghiên cứu thị trường (hiện tại đưa ra tạm 2 3 cái)**
 
