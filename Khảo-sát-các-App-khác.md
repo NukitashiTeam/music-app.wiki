@@ -70,3 +70,9 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Thang đo: Thấp / Trung bình / Cao
 
 * Lý do: Đo xem app có giữ chân người dùng quay lại thường xuyên không (playlist mới, gợi ý mới).
+
+
+| Cột 1       | Cột 2       | Cột 3       |
+|-------------|-------------|-------------|
+| Nội dung 1  | Nội dung 2  | Nội dung 3  |
+| Nội dung 4  | Nội dung 5  | Nội dung 6  |
