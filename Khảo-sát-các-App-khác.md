@@ -86,9 +86,9 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 ### **Giao diện tổng quát**
 
 <p align="center">
-  <img width="946" height="2046" alt="image" src="https://github.com/user-attachments/assets/20197303-53d4-4144-89a5-e9a4cc8f076c" />
-  <img width="946" height="2046" alt="image" src="https://github.com/user-attachments/assets/77cbf875-fce3-437e-9ed0-1661fd8c33e3" />
-  <img width="946" height="2046" alt="image" src="https://github.com/user-attachments/assets/4ee169e0-d79a-4a6a-ae79-e37e96d86f27" />
+  <img src="https://github.com/user-attachments/assets/20197303-53d4-4144-89a5-e9a4cc8f076c" height="350"/>
+  <img src="https://github.com/user-attachments/assets/77cbf875-fce3-437e-9ed0-1661fd8c33e3" height="350"/>
+  <img src="https://github.com/user-attachments/assets/4ee169e0-d79a-4a6a-ae79-e37e96d86f27" height="350"/>
 </p>
 
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
