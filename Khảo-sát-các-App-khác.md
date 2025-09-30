@@ -108,7 +108,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 
 ### **Giao diện tổng quát**
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/89eeb63b-c069-428a-b301-eb1709a4be35" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/8fc285b2-876a-4b6a-9f52-0b594a054a99" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/1c0f561b-ded6-4e13-a67a-c1d34b694aac" height="350" hspace="10"/>
