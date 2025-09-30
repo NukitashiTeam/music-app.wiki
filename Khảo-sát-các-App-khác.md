@@ -102,6 +102,31 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
 * Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
 
+## SoundCloud: 
+
+<img width="227" height="186" alt="image" src="https://github.com/user-attachments/assets/9d988bd8-e278-4070-95b1-8404f88dd7c7" />
+
+### **Giao diện tổng quát**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/89eeb63b-c069-428a-b301-eb1709a4be35" height="350" hspace="10"/>
+  <img src="https://github.com/user-attachments/assets/8fc285b2-876a-4b6a-9f52-0b594a054a99" height="350" hspace="10"/>
+  <img src="https://github.com/user-attachments/assets/1c0f561b-ded6-4e13-a67a-c1d34b694aac" height="350" hspace="10"/>
+  <img src="https://github.com/user-attachments/assets/cf029341-580e-4017-ae27-e96804edb0b7" height="350" hspace="10"/>
+</p>
+
+
+### Điểm mạnh: 
+
+* Đầy đủ và đa dạng các chức năng cần có cho một app nghe nhạc.
+* Có chức năng tạo playlist nhanh gọn và hợp lý
+* Có các playlist sẵn có theo tâm trạng người nghe để dễ dàng lựa chọn.
+
+### Điểm yếu:
+
+* Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
+* Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
+
 # 2.4. Báo cáo nghiên cứu thị trường
 
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
