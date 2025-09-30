@@ -28,9 +28,49 @@ Trong cuộc sống ngày nay, âm nhạc đã trở thành một phần gắn l
 
 Dự định ban đầu của nhóm khi tạo khảo sát thì sẽ thu thập khoảng 20 đến 25 câu trả lời với mục tiêu hướng đến chủ yếu sẽ là các bạn trẻ trong độ tuổi từ 18 đến 25 nhàm tạo ra giá trị tham chiếu cụ thể cho ứng dụng. Tuy nhiên, sau khi cân nhắc về việc mở rộng ứng dụng cũng như kiểm tra xem việc mở rộng thị trường người dùng có khả thi cũng như có thể tham khảo thêm từ những đối tượng thuộc các độ tuổi, nghề nghiệp khác. Vì thế nhóm đã gửi và đợi thêm 1 khoảng thời gian cho đến khi số lượng câu trả lời lên đến hơn mức 50 người thì mới đóng khảo sát và tập trung phân tích từ những phản hồi nhận được.
 
+Từ buổi khảo sát cá nhân mà nhóm đã đề ra, nhóm chúng tôi đã tìm ra được các dẫn chứng hợp lý cho việc các vấn đề đã đề ra trước đó hoàn toàn có cơ sở dựa trên các dữ liệu dưới đây.
+
+### **3.1. Mỗi khi học tập, làm việc hoặc chạy deadline, người dùng phải mất thời gian tìm playlist phù hợp với tâm trạng.**
+
+<img width="930" height="438" alt="image" src="https://github.com/user-attachments/assets/92276b1a-dd64-429a-a1a0-553aa2cb0ff9" />
+
+<img width="920" height="350" alt="image" src="https://github.com/user-attachments/assets/be915626-edf4-43bc-ba57-f81ec6a87e8b" />
+
+Điểm dễ dàng có thể nhận thấy rằng rất nhiều người có sự khó khăn nhất định khi 40% người phản hồi cho điểm số 1 (vô cùng khó khăn) và 50.9% số người trả lời cho ra điểm 2 (bình thường) và chỉ có 9.1% trong số đó cho rằng họ không gặp bất tiện trong việc lựa chọn ra playlist thích hợp cho bản thân khi nghe nhạc cho thấy tiềm năng để phát triển một công cụ tạo playlist nhạc cần thiết cho cơ số người dùng trên.
+
+Đồng thời, dù 60% cho rằng họ chỉ mất dưới 5 phút, nhưng vẫn có tới 40% còn lại mất từ 5 phút trở lên, thậm chí có người mất hơn 15 phút để chọn playlist. Những con số này chứng tỏ việc lựa chọn playlist phù hợp với mood/hoạt động vẫn còn gây ra sự bất tiện cho người dùng. Vì vậy, một ứng dụng di động có khả năng tự động gợi ý hoặc tạo playlist dựa trên tâm trạng hiện tại sẽ giải quyết được nhu cầu thực tế này và mang lại trải nghiệm nghe nhạc thuận tiện hơn.
+
+Từ đó cho thấy việc **người dùng phải mất thời gian tìm playlist phù hợp với tâm trạng trong thời điểm làm việc hoặc học tập** là hoàn toàn có tồn tại và có sự bức bối khi gặp phải.
+
+### **3.2. Có lúc muốn thư giãn, nhưng lại không biết chọn nhạc nhẹ nhàng hay sôi động để lấy lại tinh thần.**
+
+<img width="954" height="439" alt="image" src="https://github.com/user-attachments/assets/56e7554a-e7e4-49ca-956b-427a6b58865b" />
+
+Dữ liệu cho thấy người dùng thường nghe nhạc trong nhiều bối cảnh khác nhau: 81,8% vào thời gian rảnh, 74,5% khi học tập/làm việc, 40% khi tập thể thao hoặc lúc không vui, và một tỷ lệ đáng kể trước khi ngủ hoặc khi di chuyển. Điều này phản ánh rằng nhu cầu nghe nhạc không chỉ đơn thuần để giải trí, mà còn gắn liền với nhiều hoạt động và trạng thái cảm xúc trong ngày. Chính sự đa dạng về ngữ cảnh này khiến việc tìm playlist phù hợp trở thành một thách thức, đồng thời cho thấy sự cần thiết của những trải nghiệm nghe nhạc có khả năng điều chỉnh và gợi ý playlist linh hoạt theo từng tình huống cụ thể.
+
+### **3.3. Một số người dùng thích nghe nhạc ngẫu hứng, nhưng lại không muốn tốn công lọc bài hát.**
+
+Mặc dù nghe nhạc theo mood là một tính năng còn khá mới mẻ, chưa phổ biến như việc lựa chọn nhạc theo sở thích cá nhân, nhưng dữ liệu khảo sát lại cho thấy một xu hướng đáng chú ý. Chỉ 10,9% người dùng chọn hoàn toàn theo mood, trong khi 29,1% vẫn ưu tiên gu quen thuộc. Tuy nhiên, con số nổi bật nhất là 60% mong muốn sự kết hợp giữa mood và sở thích cá nhân, cho thấy người dùng không coi đây là hai lựa chọn tách biệt mà là những yếu tố bổ trợ cho nhau.
+
+<img width="949" height="398" alt="image" src="https://github.com/user-attachments/assets/1269a9ef-c0b9-48e8-aeed-39dbe15667fb" />
+
+<img width="949" height="441" alt="image" src="https://github.com/user-attachments/assets/acc014d8-bba7-4e5f-ac6d-0d8f39e2ad6b" />
+
+Điều này chứng minh rằng, dù còn mới mẻ, tính năng nghe nhạc theo mood vẫn có chỗ đứng nếu được triển khai theo hướng bổ sung cho trải nghiệm cá nhân hóa. Thực tế, hơn 94% người dùng thể hiện mức độ đồng ý với ý tưởng ứng dụng tự động tạo playlist kết hợp mood và gu nhạc cá nhân, khẳng định tiềm năng phát triển tích cực của tính năng này.
+
+### **3.4. Tình trạng “nghe mãi một playlist quen thuộc” dễ khiến trải nghiệm nhàm chán.**
+
+<img width="950" height="480" alt="image" src="https://github.com/user-attachments/assets/d2fcb416-eca6-4955-9bf7-e67e794c38e5" />
+
+<img width="949" height="439" alt="image" src="https://github.com/user-attachments/assets/e1779238-30d9-4643-ba8b-21f615f62820" />
+
+Kết quả khảo sát cho thấy 67,3% người dùng đánh giá cao tính năng gợi ý bài hát mới dựa trên sở thích, trong khi 63,6% xem việc lưu playlist cá nhân là rất quan trọng. Hai con số này phản ánh rõ nhu cầu kép của người nghe: vừa muốn khám phá những giai điệu mới, vừa cần lưu giữ không gian âm nhạc riêng cho bản thân. Điều này cũng cho thấy rằng một ứng dụng âm nhạc không chỉ nên dừng lại ở việc đáp ứng nhu cầu nghe nhạc tức thời, mà còn cần trở thành nơi tạo dựng và duy trì thói quen cá nhân hóa lâu dài.
+
+Trong bức tranh tổng thể, việc phát triển hệ thống gợi ý thông minh kết hợp với khả năng lưu playlist chính là chìa khóa để cân bằng giữa khám phá và lưu giữ. Đây cũng là hướng đi phù hợp với xu hướng thực tế, khi người dùng trẻ ngày càng tìm kiếm trải nghiệm âm nhạc vừa mới mẻ, vừa phản chiếu cá tính riêng của mình.
+
+
+
 # **4. Nghiên cứu thị trường (hiện tại đưa ra tạm 2 3 cái)**
-
-
 
 # **5. Business Canvas do team đề ra**
 
