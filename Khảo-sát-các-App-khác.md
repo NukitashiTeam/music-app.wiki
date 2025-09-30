@@ -1,8 +1,8 @@
-# 2. Xác định mục tiêu nghiên cứu
+# 2.1. Xác định mục tiêu nghiên cứu
 
 Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có một ứng dụng nghe nhạc cá nhân hóa theo tâm trạng, ưu tiên sự đơn giản, tiết kiệm thời gian, và có thêm tính năng phụ trợ như like/dislike, chia sẻ playlist để nâng cao trải nghiệm. Vì vậy, mục tiêu nghiên cứu là xem trên thị trường hiện nay các nhu cầu này được giải quyết như thế nào, và đâu là khoảng trống để nhóm khai thác.
 
-## 2.1. Cá nhân hóa và gợi ý nhạc theo tâm trạng
+## 2.1.1. Cá nhân hóa và gợi ý nhạc theo tâm trạng
 
 * Insight liên quan: Hơn một nửa sinh viên được khảo sát mong muốn hệ thống tự động hóa để không phải mất thời gian tìm nhạc.
 
@@ -10,7 +10,7 @@ Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có 
 
 * Khoảng trống: Người dùng mới hoặc sinh viên có nhu cầu ngắn hạn (ví dụ: học nhóm, ôn thi) ít khi được gợi ý đúng.
 
-## 2.2. Cơ chế Like/Dislike để cá nhân hóa
+## 2.1.2. Cơ chế Like/Dislike để cá nhân hóa
 
 * Insight liên quan: 56.4% sinh viên “rất muốn” có tính năng này.
 
@@ -18,7 +18,7 @@ Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có 
 
 * Khoảng trống: Chưa có công cụ tinh gọn, trực quan chỉ xoay quanh việc học – giải trí – thư giãn cho sinh viên.
 
-## 2.3. Chia sẻ playlist với bạn bè
+## 2.1.3. Chia sẻ playlist với bạn bè
 
 * Insight liên quan: Mức độ quan tâm trải đều, không phải cốt lõi, nhưng vẫn có một tệp quan tâm chia sẻ.
 
@@ -26,7 +26,7 @@ Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có 
 
 * Khoảng trống: Thiếu mô hình “chia sẻ nhóm nhỏ” – ví dụ chia playlist cho lớp, nhóm học tập, bạn cùng ký túc xá.
 
-## 2.4. Tạo playlist thủ công và playlist mẫu
+## 2.1.4. Tạo playlist thủ công và playlist mẫu
 
 * Insight liên quan: Nhiều sinh viên phản ánh việc tự tạo playlist mất thời gian.
 
