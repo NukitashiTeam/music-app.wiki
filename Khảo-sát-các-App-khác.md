@@ -1,1 +1,40 @@
-các app cầ
+#2. Xác định mục tiêu nghiên cứu
+
+Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có một ứng dụng nghe nhạc cá nhân hóa theo tâm trạng, ưu tiên sự đơn giản, tiết kiệm thời gian, và có thêm tính năng phụ trợ như like/dislike, chia sẻ playlist để nâng cao trải nghiệm. Vì vậy, mục tiêu nghiên cứu là xem trên thị trường hiện nay các nhu cầu này được giải quyết như thế nào, và đâu là khoảng trống để nhóm khai thác.
+
+## 2.1. Cá nhân hóa và gợi ý nhạc theo tâm trạng
+
+* Insight liên quan: Hơn một nửa sinh viên được khảo sát mong muốn hệ thống tự động hóa để không phải mất thời gian tìm nhạc.
+
+* Thị trường đang làm: Các ứng dụng lớn dựa nhiều vào hành vi nghe nhạc trong quá khứ.
+
+* Khoảng trống: Người dùng mới hoặc sinh viên có nhu cầu ngắn hạn (ví dụ: học nhóm, ôn thi) ít khi được gợi ý đúng.
+
+## 2.2. Cơ chế Like/Dislike để cá nhân hóa
+
+* Insight liên quan: 56.4% sinh viên “rất muốn” có tính năng này.
+
+* Thị trường đang làm: Một số nền tảng có nhưng chưa gắn với trải nghiệm học tập (ví dụ: lọc nhạc gây mất tập trung).
+
+* Khoảng trống: Chưa có công cụ tinh gọn, trực quan chỉ xoay quanh việc học – giải trí – thư giãn cho sinh viên.
+
+## 2.3. Chia sẻ playlist với bạn bè
+
+* Insight liên quan: Mức độ quan tâm trải đều, không phải cốt lõi, nhưng vẫn có một tệp quan tâm chia sẻ.
+
+* Thị trường đang làm: Hầu hết các app có chia sẻ công khai.
+
+* Khoảng trống: Thiếu mô hình “chia sẻ nhóm nhỏ” – ví dụ chia playlist cho lớp, nhóm học tập, bạn cùng ký túc xá.
+
+## 2.4. Tạo playlist thủ công và playlist mẫu
+
+* Insight liên quan: Nhiều sinh viên phản ánh việc tự tạo playlist mất thời gian.
+
+* Thị trường đang làm: Cho phép người dùng tạo playlist từ đầu.
+
+* Khoảng trống: Ít app cung cấp sẵn “playlist mẫu” cho mood cụ thể (chill, tập trung, giải trí nhanh) để người dùng chỉnh sửa ngay.
+
+**Kết luận**
+
+Từ việc đối chiếu insight khảo sát với những gì thị trường đang làm, có thể thấy:
+Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi sâu vào bối cảnh sinh viên. Những tính năng mà sinh viên mong muốn (like/dislike để cá nhân hóa, playlist mẫu nhanh, chia sẻ nhóm nhỏ) chưa được chú trọng. Do đó, cần có một giải pháp mới: ứng dụng nghe nhạc cá nhân hóa theo mood, đơn giản – gọn nhẹ – phù hợp cho sinh viên, chứ không chỉ là bản sao của các app nhạc phổ biến.
