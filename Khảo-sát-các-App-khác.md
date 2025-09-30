@@ -38,3 +38,35 @@ Sau khi phân tích khảo sát, nhóm nhận thấy sinh viên mong muốn có 
 
 Từ việc đối chiếu insight khảo sát với những gì thị trường đang làm, có thể thấy:
 Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi sâu vào bối cảnh sinh viên. Những tính năng mà sinh viên mong muốn (like/dislike để cá nhân hóa, playlist mẫu nhanh, chia sẻ nhóm nhỏ) chưa được chú trọng. Do đó, cần có một giải pháp mới: ứng dụng nghe nhạc cá nhân hóa theo mood, đơn giản – gọn nhẹ – phù hợp cho sinh viên, chứ không chỉ là bản sao của các app nhạc phổ biến.
+
+# 2.2. Bộ tiêu chí đánh giá cho hệ thống.
+
+## Mức độ cá nhân hóa playlist
+
+* Thang đo: Không có / Cơ bản / Trung bình / Cao
+
+* Lý do: Insight cho thấy sinh viên muốn app gợi ý đúng tâm trạng, tiết kiệm thời gian tìm nhạc.
+
+## Độ dễ sử dụng & tốc độ thao tác
+
+* Thang đo: 1 (Khó, chậm) → 5 (Rất dễ, rất nhanh)
+
+* Lý do: Người dùng trẻ, bận rộn cần thao tác đơn giản, không rườm rà.
+
+## Khả năng tiết kiệm thời gian
+
+* Thang đo: 1 (Không tiết kiệm) → 5 (Rất tiết kiệm)
+
+* Lý do: Cốt lõi của app là “mở lên có nhạc đúng mood ngay” mà không phải tự chọn.
+
+## Khả năng chia sẻ & kết nối
+
+* Thang đo: Không có / Hạn chế / Đầy đủ
+
+* Lý do: Một phần người dùng muốn chia sẻ playlist với bạn bè → tạo tính cộng đồng.
+
+## Mức độ duy trì hứng thú người dùng
+
+* Thang đo: Thấp / Trung bình / Cao
+
+* Lý do: Đo xem app có giữ chân người dùng quay lại thường xuyên không (playlist mới, gợi ý mới).
