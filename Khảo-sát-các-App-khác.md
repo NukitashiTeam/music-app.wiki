@@ -74,5 +74,5 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 
 | Giải pháp   | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác| Khả năng tiết kiệm thời gian| Khả năng chia sẻ & kết nối| Mức độ duy trì hứng thú người dùng| Ưu điểm nổi bật| Hạn chế|
 |-------------|-------------|-------------|
-| Nội dung 1  | Nội dung 2  | Nội dung 3  |
-| Nội dung 4  | Nội dung 5  | Nội dung 6  |
+| Nội dung 1  | Nội dung 2  | Nội dung 3  |4| 5| 6| 7|
+| Nội dung 4  | Nội dung 5  | Nội dung 6  |8| 9| 10| 11|
