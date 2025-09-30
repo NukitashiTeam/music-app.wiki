@@ -70,7 +70,9 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Thang đo: Thấp / Trung bình / Cao
 
 * Lý do: Đo xem app có giữ chân người dùng quay lại thường xuyên không (playlist mới, gợi ý mới).
-
+#  Trải nghiệm các App khác
+##  Nhaccuatui (NCT):
+### Điểm mạnh: 
 
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
 |-----------------------|-----------------------------|---------------------------------|------------------------------|-----------------------------|--------------------------|----------------------------------|---------------------------------------|
