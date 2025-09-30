@@ -77,7 +77,6 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
 |-----------------------|-----------------------------|---------------------------------|------------------------------|-----------------------------|--------------------------|----------------------------------|---------------------------------------|
 | Nhaccuatui            | Trung bình                  | 4                               | 3                            | Hạn chế                     | Trung bình               | Miễn phí        | Tính năng “theo mood” hoặc “recommendation” chưa tinh vi  |
-
 | Nhaccuatui            | Trung bình                  | 4                               | 3                            | Hạn chế                     | Trung bình               | Miễn phí        | Tính năng “theo mood” hoặc “recommendation” chưa tinh vi  |
 
 
