@@ -84,7 +84,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
   <img src="https://github.com/user-attachments/assets/4a2b9ead-a935-44f5-b6a7-da2be7110b7f" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/d896cdcd-d8f9-40ac-84b6-77a7a907726b" height="350" hspace="10"/>
 </p>
-### **Mô tả**
+### Mô tả
 
 Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thuộc với nhiều thế hệ sinh viên. Thế mạnh chính là nhạc Việt với nhiều playlist chủ đề quen thuộc (Top Việt, Nhạc Trẻ, Bolero...). Người dùng có thể nghe miễn phí, tạo playlist, và đồng bộ giữa web – app.
 
@@ -110,7 +110,7 @@ Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thu
   <img src="https://github.com/user-attachments/assets/77cbf875-fce3-437e-9ed0-1661fd8c33e3" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/4ee169e0-d79a-4a6a-ae79-e37e96d86f27" height="350" hspace="10"/>
 </p>
-### **Mô tả**
+### Mô tả
 
 Audiomack là ứng dụng nghe nhạc quốc tế, nổi bật ở mảng Hip-Hop, Rap, R&B, Afrobeat và nhạc indie. Ứng dụng hướng đến giới trẻ yêu nhạc mới, đặc biệt là underground. Người dùng có thể tải nhạc miễn phí để nghe offline.
 ### Điểm mạnh: 
@@ -137,7 +137,7 @@ Audiomack là ứng dụng nghe nhạc quốc tế, nổi bật ở mảng Hip-H
   <img src="https://github.com/user-attachments/assets/cf029341-580e-4017-ae27-e96804edb0b7" height="350" hspace="10"/>
 </p>
 
-###** Mô tả**
+### Mô tả
 
 SoundCloud là nền tảng nhạc toàn cầu, đặc biệt cho nghệ sĩ indie và underground. Đây là nơi ra đời của nhiều bản hit từ các nghệ sĩ trẻ trước khi họ nổi tiếng.
 ### Điểm mạnh: 
@@ -164,7 +164,7 @@ SoundCloud là nền tảng nhạc toàn cầu, đặc biệt cho nghệ sĩ ind
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/7335b613-34ff-472c-ac7e-c1c549a93584" />
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/cb6b1a5a-9745-4972-90a0-6b6abaaa3bf1" />
 </p>
-### ** Mô tả**
+###  Mô tả
 
 Spotify là ứng dụng nghe nhạc hàng đầu thế giới, nổi bật với AI cá nhân hóa trải nghiệm người dùng. Người dùng được gợi ý playlist theo thói quen, thời điểm, và tâm trạng (mood). App có nhiều tính năng cộng đồng (Blend, Collaborative playlist, chia sẻ story).
 ### Điểm mạnh: 
@@ -193,7 +193,7 @@ Spotify là ứng dụng nghe nhạc hàng đầu thế giới, nổi bật vớ
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/a0f00b81-1def-4c5a-b8b9-2a1cd0f84201" />
 </p>
 
-## **Mô tả**
+## Mô tả
 
 Zing MP3 là app nghe nhạc nổi bật ở Việt Nam, mạnh ở Vpop, BXH, playlist hot trend. Được nhiều bạn trẻ quen dùng từ lâu nhờ giao diện tiếng Việt thân thiện, dễ thao tác.
 ### Điểm mạnh: 
