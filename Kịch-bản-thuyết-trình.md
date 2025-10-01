@@ -74,58 +74,61 @@ Từ các dữ liệu khảo sát trên, có thể thấy bốn vấn đề đ�
 
 # **4. Nghiên cứu thị trường (hiện tại đưa ra tạm 2 3 cái)**
 
-## 4. Đánh giá trải nghiệm người dùng theo 5 tiêu chí
-
-Trong phần này, chúng ta sẽ so sánh Spotify và ZingMP3 dựa trên 5 tiêu chí:  
-(1) Nhanh & tiện, (2) Cá nhân hóa, (3) Kết hợp mood & gu nhạc, (4) Làm mới trải nghiệm, (5) Trải nghiệm thoải mái.  
-Mỗi tiêu chí đều được phân tích ngắn gọn, kèm hình ảnh minh họa.
-
----
+Trong phần này, nhóm sẽ so sánh Spotify và ZingMP3 dựa trên 5 tiêu chí:  
+* Nhanh & tiện
+* Cá nhân hóa, Kết hợp mood & gu nhạc 
+* Làm mới trải nghiệm 
+* Trải nghiệm thoải mái.  
 
 ### 4.1 Nhanh & tiện (không tốn thời gian chọn nhạc)
-- **Spotify**: Tính năng "Daily Mix", "Discover Weekly" và gợi ý thông minh giúp người dùng có thể nghe ngay mà không phải mất công chọn.  
-*(Chèn hình Spotify ở đây)*  
+- **Spotify**: Vào app là có ngay playlist “Made for You” như Daily Mix, Discover Weekly, Release Radar. Khi hết danh sách, Autoplay tự phát nhạc liên quan để trải nghiệm liền mạch.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/3aeef350-8463-4930-97c3-ad5e5330c408" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/af737661-aa15-4a4a-8334-05c8c2c31d46" />
+</p>
 
-- **ZingMP3**: Có playlist hot, BXH theo tuần và radio, giúp người dùng chọn nhanh. Tuy nhiên tốc độ chưa "tự động" bằng Spotify.  
-*(Chèn hình ZingMP3 ở đây)*  
+- **ZingMP3**: Có #ZingChart, playlist hot và nhiều chủ đề sẵn để nghe nhanh. Ứng dụng còn hỗ trợ tìm kiếm bằng giọng nói tiếng Việt để chọn nhạc tiện hơn.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/c8c65b93-1187-4b4a-9ffc-b1fd20045ec6" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/496ae522-56e5-42ab-9c79-4cf08be4ecc8" />
+</p>
 
----
+### 4.2 Cá nhân hóa thông minh, Kết hợp mood & gu nhạc cá nhân (dựa trên mood + tình huống)
+- **Spotify**: Cá nhân hóa rất mạnh với Daylist, Made for You, Discover Weekly. App gợi ý nhạc phù hợp thói quen và thậm chí phân theo thời điểm trong ngày.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/de348d9e-c484-4926-89de-730e5b544466" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/ed0f9028-0a55-4dfe-9b8d-401511cd63ff" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/367fd7e5-35a5-4f57-98d6-ff3c5b1d53aa" />
+</p>
 
-### 4.2 Cá nhân hóa thông minh (dựa trên mood + tình huống)
-- **Spotify**: Cá nhân hóa rất mạnh nhờ AI. App gợi ý nhạc sát với thói quen và mood, thậm chí còn phân theo thời gian trong ngày.  
-*(Chèn hình Spotify ở đây)*  
+- **ZingMP3**: Có gợi ý playlist theo chủ đề và xu hướng, nhưng mức độ cá nhân hóa còn hạn chế. Chủ yếu tập trung vào nội dung hot và nhạc Việt đại chúng.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/b8b4405b-cf9a-4fd5-a6e0-913ba5ea2bfc" />
+</p>
 
-- **ZingMP3**: Có gợi ý playlist theo chủ đề, nhưng mức độ cá nhân hóa chưa sâu, chủ yếu dựa vào xu hướng chung.  
-*(Chèn hình ZingMP3 ở đây)*  
+### 4.3 Làm mới trải nghiệm (khám phá nhạc mới + lưu playlist)
+- **Spotify**: Discover Weekly và Release Radar cập nhật hằng tuần giúp khám phá nhạc mới dễ dàng. Người dùng cũng có thể lưu nhanh về thư viện để nghe lại.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/1ad86898-222f-40b1-881e-7d069510cf54" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/05236b83-ef51-4753-bbe9-30b87f1b0e42" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/4be326ea-726d-432d-857a-961f0d477bfb" />
+</p>
 
----
+- **ZingMP3**: Cập nhật nhạc Việt rất nhanh với nhiều BXH và chủ đề. Tuy nhiên tính năng khám phá cá nhân hóa chưa đa dạng như Spotify.  
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/24eb6232-ca4a-4e8d-be22-d8b4aa394e81" />
+  ![Uploading image.png…]()
+</p>
 
-### 4.3 Kết hợp mood & gu nhạc cá nhân
-- **Spotify**: Các playlist theo mood (chill, workout, focus...) được cá nhân hóa thêm bởi gu riêng của người dùng, tạo trải nghiệm cân bằng.  
-*(Chèn hình Spotify ở đây)*  
+### 4.4 Trải nghiệm thoải mái, tự nhiên
+- **Spotify**: Giao diện thống nhất và hiện đại, dễ dùng trên nhiều thiết bị. Các tính năng như Crossfade, Automix hay Spotify Connect giúp trải nghiệm liền mạch. 
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/66c29d25-7b2d-47cf-be03-d296c3b6cf4e" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/3149433f-c62c-409c-b2ad-3760340ed89e" />
+</p> 
 
-- **ZingMP3**: Chủ yếu tách riêng playlist theo mood hoặc theo nghệ sĩ. Chưa thực sự hòa trộn mood với gu nhạc cá nhân.  
-*(Chèn hình ZingMP3 ở đây)*  
-
----
-
-### 4.4 Làm mới trải nghiệm (khám phá nhạc mới + lưu playlist)
-- **Spotify**: "Release Radar", "Discover Weekly" và gợi ý liên tục giúp người dùng khám phá nhạc mới dễ dàng, đồng thời quản lý playlist tiện lợi.  
-*(Chèn hình Spotify ở đây)*  
-
-- **ZingMP3**: Cập nhật nhạc Việt mới nhanh, nhiều BXH theo chủ đề. Tuy nhiên tính năng khám phá cá nhân hóa chưa đa dạng bằng Spotify.  
-*(Chèn hình ZingMP3 ở đây)*  
-
----
-
-### 4.5 Trải nghiệm thoải mái, tự nhiên
-- **Spotify**: Giao diện hiện đại, thống nhất trên nhiều thiết bị, dễ dùng và mượt. Trải nghiệm nghe liền mạch, không bị gián đoạn.  
-*(Chèn hình Spotify ở đây)*  
-
-- **ZingMP3**: Giao diện thân thuộc với người Việt, dễ thao tác, nhưng còn quảng cáo và chưa đồng bộ hoàn hảo giữa các nền tảng.  
-*(Chèn hình ZingMP3 ở đây)*  
-
----
+- **ZingMP3**: Giao diện quen thuộc với người dùng Việt, thao tác đơn giản và rõ ràng. Tuy nhiên bản miễn phí có quảng cáo và chưa đồng bộ hoàn hảo trên mọi nền tảng.  
+*(Chèn hình ZingMP3 ở đây)*
 
 # **5. Business Canvas do team đề ra**
 
