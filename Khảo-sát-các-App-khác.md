@@ -84,7 +84,8 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
   <img src="https://github.com/user-attachments/assets/4a2b9ead-a935-44f5-b6a7-da2be7110b7f" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/d896cdcd-d8f9-40ac-84b6-77a7a907726b" height="350" hspace="10"/>
 </p>
-
+### **Mô tả**
+Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thuộc với nhiều thế hệ sinh viên. Thế mạnh chính là nhạc Việt với nhiều playlist chủ đề quen thuộc (Top Việt, Nhạc Trẻ, Bolero...). Người dùng có thể nghe miễn phí, tạo playlist, và đồng bộ giữa web – app.
 ### Điểm mạnh: 
 * Giao diện dễ nhìn
 * Các bước tạo playlist khá đơn giản 
@@ -204,6 +205,11 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 | Spotify | Cao | 5 | 5 | Đầy đủ | Cao | Cá nhân hoá mạnh (Discover Weekly, Daily Mix, Release Radar, Blend), thao tác nhanh, “mở lên có nhạc đúng mood” | Nhiều tính năng dễ gây “ngợp” cho người mới; một số nội dung/bản quyền hạn chế theo khu vực |
 | ZingMP3 | Trung bình | 4 | 4 | Hạn chế | Trung bình | Dễ tiếp cận nhạc Việt/BXH, giao diện quen; playlist chủ đề mở nhanh, tìm hit thuận tiện | Cá nhân hoá chưa sâu, thiếu cộng tác playlist; gợi ý theo mood chưa mạnh, cần tự lọc nhiều hơn |
 
-### Kết luận
-
-
+# Kết luận
+## Giải pháp hiện tại có điểm mạnh gì?
+* Các ứng dụng có giao diện quen thuộc với người dùng trong nước, thao tác tạo playlist tương đối dễ.
+* Một số app như Spotify còn phát triển cộng đồng tốt (chia sẻ, collab playlist, Blend), giữ chân người dùng lâu dài.
+## Khoảng trống chưa được giải 
+* Ứng dụng nhạc Việt (NCT, ZingMP3): chưa có cá nhân hóa mạnh theo mood; tìm nhạc theo tâm trạng còn thủ công, mất thời gian.
+* Ứng dụng quốc tế (Audiomack, SoundCloud): có playlist mood nhưng vẫn mang tính “cứng nhắc”, thiếu sự đa dạng và cập nhật liên tục, dễ gây nhàm chán.
+* Người dùng sinh viên cần “mở app là có nhạc đúng mood ngay”, tiết kiệm thời gian, nhưng hiện tại chưa có app nào giải quyết triệt để nhu cầu này.
