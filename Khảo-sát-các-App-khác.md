@@ -86,7 +86,10 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 ### Điểm mạnh: 
 * Giao diện dễ nhìn
 * Các bước tạo playlist khá đơn giản 
+* Nhiều nhạc miễn phí
 ### Điểm yếu:
+* Các bước tìm phần nhạc theo tâm trạng khá lâu.
+* Khi search tìm nhạc theo chủ đề thì chỉ có thể tìm ra playlist có cùng tên hoặc các tên nhạc có chứa ký tự được tìm kiếm chứ không tìm ra được nhạc theo chủ đề tâm trạng
 
 ## Audiomack: 
 
