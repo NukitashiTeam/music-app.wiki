@@ -204,4 +204,6 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 | Spotify | Cao | 5 | 5 | Đầy đủ | Cao | Cá nhân hoá mạnh (Discover Weekly, Daily Mix, Release Radar, Blend), thao tác nhanh, “mở lên có nhạc đúng mood” | Nhiều tính năng dễ gây “ngợp” cho người mới; một số nội dung/bản quyền hạn chế theo khu vực |
 | ZingMP3 | Trung bình | 4 | 4 | Hạn chế | Trung bình | Dễ tiếp cận nhạc Việt/BXH, giao diện quen; playlist chủ đề mở nhanh, tìm hit thuận tiện | Cá nhân hoá chưa sâu, thiếu cộng tác playlist; gợi ý theo mood chưa mạnh, cần tự lọc nhiều hơn |
 
+### Kết luận
+
 
