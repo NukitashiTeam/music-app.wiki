@@ -225,4 +225,7 @@ Zing MP3 là app nghe nhạc nổi bật ở Việt Nam, mạnh ở Vpop, BXH, p
 ## Khoảng trống chưa được giải 
 * Ứng dụng nhạc Việt (NCT, ZingMP3): chưa có cá nhân hóa mạnh theo mood; tìm nhạc theo tâm trạng còn thủ công, mất thời gian.
 * Ứng dụng quốc tế (Audiomack, SoundCloud): có playlist mood nhưng vẫn mang tính “cứng nhắc”, thiếu sự đa dạng và cập nhật liên tục, dễ gây nhàm chán.
-* Người dùng sinh viên cần “mở app là có nhạc đúng mood ngay”, tiết kiệm thời gian, nhưng hiện tại chưa có app nào giải quyết triệt để nhu cầu này.
+* Sinh viên cần “mở app là có nhạc đúng mood ngay”, tiết kiệm thời gian, nhưng hiện tại chưa có app nào giải quyết triệt để nhu cầu này.
+## Nhóm đề xuất
+* Tập trung phát triển cá nhân hóa playlist theo mood thông minh, dựa trên hành vi, thời gian, bối cảnh (sáng, tối, học tập, thư giãn…).
+* Đơn giản hóa thao tác: chỉ cần 1–2 click là có playlist phù hợp
