@@ -74,6 +74,8 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 #  2.3. Trải nghiệm các App khác
 
 ##  Nhaccuatui (NCT):
+<img width="192" height="195" alt="image" src="https://github.com/user-attachments/assets/677cd59f-c322-4c23-b513-171a57e32cba" />
+
 ### Điểm mạnh: 
 * Giao diện dễ nhìn
 * Các bước tạo playlist khá đơn giản 
