@@ -193,5 +193,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 | Nhaccuatui            | Trung bình                  | 4                               | 3                            | Hạn chế                     | Trung bình               | Miễn phí        | Tính năng “theo mood” hoặc “recommendation” chưa tinh vi  |
 | Audiomack            | Khá                  | 3                               | 2                            | Hạn chế                    | Trung bình               | Giao diện độc đáo       | Tính năng “theo mood” nằm ở vị trí không rõ ràng, không được đề cập rõ ràng trong hệ thống  |
 | SoundCloud           | Tốt                  | 4                             | 5                         | Đầy đủ                  | Trung bình               | Đem lại cảm giác đơn giản, tiết kiệm thời gian, dễ sử dụng do tập trung vào các yếu tổ quan trọng        | chức năng tạo ra playlist ngẫu nhiên theo mood đã chọn không có, chỉ đơn thuần là tự tạo |
+| Spotify | Cao | 5 | 5 | Đầy đủ | Cao | Cá nhân hoá mạnh (Discover Weekly, Daily Mix, Release Radar, Blend), thao tác nhanh, “mở lên có nhạc đúng mood” | Nhiều tính năng dễ gây “ngợp” cho người mới; một số nội dung/bản quyền hạn chế theo khu vực |
+| ZingMP3 | Trung bình | 4 | 4 | Hạn chế | Trung bình | Dễ tiếp cận nhạc Việt/BXH, giao diện quen; playlist chủ đề mở nhanh, tìm hit thuận tiện | Cá nhân hoá chưa sâu, thiếu cộng tác playlist; gợi ý theo mood chưa mạnh, cần tự lọc nhiều hơn |
 
 
