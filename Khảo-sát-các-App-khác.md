@@ -74,8 +74,10 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 #  2.3. Trải nghiệm các App khác
 
 ##  Nhaccuatui (NCT):
+
 <img width="192" height="195" alt="image" src="https://github.com/user-attachments/assets/c85a0117-38e4-449d-ad68-26384c5640dc" />
-### ** Giao diện tổng quát **
+
+### **Giao diện tổng quát**
 <p align="left">
   <img src="https://github.com/user-attachments/assets/aa53c70a-3260-452f-a097-0014e391d309" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/71ee790a-ce86-4ae9-a185-44a3669ab467" height="350" hspace="10"/>
