@@ -92,7 +92,10 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 ### Điểm yếu:
 * Các bước tìm phần nhạc theo tâm trạng khá lâu.
 * Khi search tìm nhạc theo chủ đề thì chỉ có thể tìm ra playlist có cùng tên hoặc các tên nhạc có chứa ký tự được tìm kiếm chứ không tìm ra được nhạc theo chủ đề tâm trạng
-
+* Tính năng “theo mood” hoặc “recommendation” chưa tinh vi như Spotify.
+* Gợi ý nhạc chưa thực sự sát với tâm trạng hay thói quen nghe nhạc của người dùng.
+* Chưa có AI/ML gợi ý chuyên sâu.
+* Không có nhiều playlist tự động được làm mới theo sở thích hàng ngày.
 ## Audiomack: 
 
 <img width="192" height="195" alt="image" src="https://github.com/user-attachments/assets/e054a3b8-c03c-4b41-b717-6d75196bc5e2" />
