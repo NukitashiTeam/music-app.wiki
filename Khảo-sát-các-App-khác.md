@@ -136,6 +136,25 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 * Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
 * Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
 
+## Spotify: 
+
+<img width="618" height="186" alt="image" src="https://github.com/user-attachments/assets/567b1021-d1cc-4308-acda-201cf6de7cc9" />
+
+### **Giao diện tổng quát**
+
+<p align="center">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/e6b30eee-883d-4d71-bd22-c379795ef1b8" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/47e6ecf3-4d88-4717-9abc-13c07b477f56" />
+</p>
+
+### Điểm mạnh: 
+
+* 
+
+### Điểm yếu:
+
+* 
+
 # 2.4. Báo cáo nghiên cứu thị trường
 
 | Giải pháp/App        | Mức độ cá nhân hóa playlist | Độ dễ sử dụng & tốc độ thao tác | Khả năng tiết kiệm thời gian | Khả năng chia sẻ & kết nối | Mức độ duy trì hứng thú | Ưu điểm nổi bật                  | Hạn chế                              |
