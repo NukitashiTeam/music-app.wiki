@@ -117,7 +117,7 @@ Trong phần này, nhóm sẽ so sánh Spotify và ZingMP3 dựa trên 5 tiêu c
 - **ZingMP3**: Cập nhật nhạc Việt rất nhanh với nhiều BXH và chủ đề. Tuy nhiên tính năng khám phá cá nhân hóa chưa đa dạng như Spotify.  
 <p align="center">
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/24eb6232-ca4a-4e8d-be22-d8b4aa394e81" />
-  ![Uploading image.png…]()
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/fcf42bcd-7228-4bd7-bdb6-556b63c4c7e6" />
 </p>
 
 ### 4.4 Trải nghiệm thoải mái, tự nhiên
@@ -128,7 +128,10 @@ Trong phần này, nhóm sẽ so sánh Spotify và ZingMP3 dựa trên 5 tiêu c
 </p> 
 
 - **ZingMP3**: Giao diện quen thuộc với người dùng Việt, thao tác đơn giản và rõ ràng. Tuy nhiên bản miễn phí có quảng cáo và chưa đồng bộ hoàn hảo trên mọi nền tảng.  
-*(Chèn hình ZingMP3 ở đây)*
+<p align="center"> 
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/a5714c8d-12a4-4839-9f4a-f1b5d5421c87" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/7eb2d001-1232-4ea6-941f-8758b6a9df32" />
+</p>
 
 # **5. Business Canvas do team đề ra**
 
