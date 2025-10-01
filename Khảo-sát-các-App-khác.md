@@ -178,14 +178,13 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 
 ### Điểm mạnh: 
 
-* Cá nhân hóa dày và thông minh; “mở lên có nhạc đúng mood”.
-* Tốc độ thao tác nhanh; UX rõ ràng; tìm kiếm tốt.
-* Chia sẻ/cộng tác playlist, Blend giúp tăng tính cộng đồng – giữ chân người dùng.
+* Giao diện thân thiện với người dùng Việt; dễ tiếp cận nội dung Việt/nhạc thịnh hành trong nước.
+* Nhanh để mở BXH/chủ đề phổ biến; phù hợp khi muốn nghe nhanh các hit/playlist có sẵn.
 
 ### Điểm yếu:
 
-* Nhiều tính năng → người mới đôi khi “ngợp”; cần thời gian làm quen để tận dụng hết.
-* Một số nội dung/yêu cầu bản quyền theo khu vực có thể hạn chế trải nghiệm (catalog, lời bài hát, v.v.).
+* Cá nhân hóa chưa sâu → người dùng phải tự chọn nhiều hơn để đúng mood.
+* Chia sẻ/cộng tác playlist còn hạn chế; tính cộng đồng chưa đa dạng như Blend/collab của Spotify.
 
 # 2.4. Báo cáo nghiên cứu thị trường
 
