@@ -84,7 +84,8 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
   <img src="https://github.com/user-attachments/assets/4a2b9ead-a935-44f5-b6a7-da2be7110b7f" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/d896cdcd-d8f9-40ac-84b6-77a7a907726b" height="350" hspace="10"/>
 </p>
-###Mô tả
+
+### Mô tả
 
 Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thuộc với nhiều thế hệ sinh viên. Thế mạnh chính là nhạc Việt với nhiều playlist chủ đề quen thuộc (Top Việt, Nhạc Trẻ, Bolero...). Người dùng có thể nghe miễn phí, tạo playlist, và đồng bộ giữa web – app.
 
@@ -110,6 +111,7 @@ Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thu
   <img src="https://github.com/user-attachments/assets/77cbf875-fce3-437e-9ed0-1661fd8c33e3" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/4ee169e0-d79a-4a6a-ae79-e37e96d86f27" height="350" hspace="10"/>
 </p>
+
 ### Mô tả
 
 Audiomack là ứng dụng nghe nhạc quốc tế, nổi bật ở mảng Hip-Hop, Rap, R&B, Afrobeat và nhạc indie. Ứng dụng hướng đến giới trẻ yêu nhạc mới, đặc biệt là underground. Người dùng có thể tải nhạc miễn phí để nghe offline.
