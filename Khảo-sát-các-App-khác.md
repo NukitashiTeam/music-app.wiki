@@ -142,9 +142,12 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 
 ### **Giao diện tổng quát**
 
-<p align="center">
+<p align="left">
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/e6b30eee-883d-4d71-bd22-c379795ef1b8" />
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/47e6ecf3-4d88-4717-9abc-13c07b477f56" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/db84b9fb-769e-4c9d-8bfd-31017b19e142" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/7335b613-34ff-472c-ac7e-c1c549a93584" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/cb6b1a5a-9745-4972-90a0-6b6abaaa3bf1" />
 </p>
 
 ### Điểm mạnh: 
