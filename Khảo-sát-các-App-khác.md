@@ -84,7 +84,7 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
   <img src="https://github.com/user-attachments/assets/4a2b9ead-a935-44f5-b6a7-da2be7110b7f" height="350" hspace="10"/>
   <img src="https://github.com/user-attachments/assets/d896cdcd-d8f9-40ac-84b6-77a7a907726b" height="350" hspace="10"/>
 </p>
-### Mô tả
+###Mô tả
 
 Nhaccuatui là ứng dụng nghe nhạc ra đời sớm ở Việt Nam, quen thuộc với nhiều thế hệ sinh viên. Thế mạnh chính là nhạc Việt với nhiều playlist chủ đề quen thuộc (Top Việt, Nhạc Trẻ, Bolero...). Người dùng có thể nghe miễn phí, tạo playlist, và đồng bộ giữa web – app.
 
