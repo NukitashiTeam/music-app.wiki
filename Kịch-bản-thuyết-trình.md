@@ -74,6 +74,59 @@ Từ các dữ liệu khảo sát trên, có thể thấy bốn vấn đề đ�
 
 # **4. Nghiên cứu thị trường (hiện tại đưa ra tạm 2 3 cái)**
 
+## 4. Đánh giá trải nghiệm người dùng theo 5 tiêu chí
+
+Trong phần này, chúng ta sẽ so sánh Spotify và ZingMP3 dựa trên 5 tiêu chí:  
+(1) Nhanh & tiện, (2) Cá nhân hóa, (3) Kết hợp mood & gu nhạc, (4) Làm mới trải nghiệm, (5) Trải nghiệm thoải mái.  
+Mỗi tiêu chí đều được phân tích ngắn gọn, kèm hình ảnh minh họa.
+
+---
+
+### 4.1 Nhanh & tiện (không tốn thời gian chọn nhạc)
+- **Spotify**: Tính năng "Daily Mix", "Discover Weekly" và gợi ý thông minh giúp người dùng có thể nghe ngay mà không phải mất công chọn.  
+*(Chèn hình Spotify ở đây)*  
+
+- **ZingMP3**: Có playlist hot, BXH theo tuần và radio, giúp người dùng chọn nhanh. Tuy nhiên tốc độ chưa "tự động" bằng Spotify.  
+*(Chèn hình ZingMP3 ở đây)*  
+
+---
+
+### 4.2 Cá nhân hóa thông minh (dựa trên mood + tình huống)
+- **Spotify**: Cá nhân hóa rất mạnh nhờ AI. App gợi ý nhạc sát với thói quen và mood, thậm chí còn phân theo thời gian trong ngày.  
+*(Chèn hình Spotify ở đây)*  
+
+- **ZingMP3**: Có gợi ý playlist theo chủ đề, nhưng mức độ cá nhân hóa chưa sâu, chủ yếu dựa vào xu hướng chung.  
+*(Chèn hình ZingMP3 ở đây)*  
+
+---
+
+### 4.3 Kết hợp mood & gu nhạc cá nhân
+- **Spotify**: Các playlist theo mood (chill, workout, focus...) được cá nhân hóa thêm bởi gu riêng của người dùng, tạo trải nghiệm cân bằng.  
+*(Chèn hình Spotify ở đây)*  
+
+- **ZingMP3**: Chủ yếu tách riêng playlist theo mood hoặc theo nghệ sĩ. Chưa thực sự hòa trộn mood với gu nhạc cá nhân.  
+*(Chèn hình ZingMP3 ở đây)*  
+
+---
+
+### 4.4 Làm mới trải nghiệm (khám phá nhạc mới + lưu playlist)
+- **Spotify**: "Release Radar", "Discover Weekly" và gợi ý liên tục giúp người dùng khám phá nhạc mới dễ dàng, đồng thời quản lý playlist tiện lợi.  
+*(Chèn hình Spotify ở đây)*  
+
+- **ZingMP3**: Cập nhật nhạc Việt mới nhanh, nhiều BXH theo chủ đề. Tuy nhiên tính năng khám phá cá nhân hóa chưa đa dạng bằng Spotify.  
+*(Chèn hình ZingMP3 ở đây)*  
+
+---
+
+### 4.5 Trải nghiệm thoải mái, tự nhiên
+- **Spotify**: Giao diện hiện đại, thống nhất trên nhiều thiết bị, dễ dùng và mượt. Trải nghiệm nghe liền mạch, không bị gián đoạn.  
+*(Chèn hình Spotify ở đây)*  
+
+- **ZingMP3**: Giao diện thân thuộc với người Việt, dễ thao tác, nhưng còn quảng cáo và chưa đồng bộ hoàn hảo giữa các nền tảng.  
+*(Chèn hình ZingMP3 ở đây)*  
+
+---
+
 # **5. Business Canvas do team đề ra**
 
 Ghi ở trong trang Business Canvas (cứ lấy hết ý ở đó hộ t nhé)
