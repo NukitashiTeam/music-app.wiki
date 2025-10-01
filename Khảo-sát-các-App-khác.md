@@ -152,11 +152,40 @@ Các nền tảng lớn đã mạnh về dữ liệu và AI, nhưng chưa đi s�
 
 ### Điểm mạnh: 
 
-* 
+* Cá nhân hóa dày và thông minh; “mở lên có nhạc đúng mood”.
+* Tốc độ thao tác nhanh; UX rõ ràng; tìm kiếm tốt.
+* Chia sẻ/cộng tác playlist, Blend giúp tăng tính cộng đồng – giữ chân người dùng.
 
 ### Điểm yếu:
 
-* 
+* Nhiều tính năng → người mới đôi khi “ngợp”; cần thời gian làm quen để tận dụng hết.
+* Một số nội dung/yêu cầu bản quyền theo khu vực có thể hạn chế trải nghiệm (catalog, lời bài hát, v.v.).
+
+## ZingMP3: 
+
+<img width="186" height="186" alt="image" src="https://github.com/user-attachments/assets/71015940-b3e6-4b5b-b578-0c376cd46ae2" />
+
+### **Giao diện tổng quát**
+
+<p align="left">
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/348b14b3-b331-4ba7-b873-472ef524e94d" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/e1570282-ec2d-4a5e-901d-05be2cb6d5c6" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/3fe4e047-bf56-4a38-b1bb-559d586b413b" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/7c3ae984-2c82-401a-8e4a-de4b4d2e5c57" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/45c93086-0dfb-415b-9aff-58dc4c76294c" />
+  <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/a0f00b81-1def-4c5a-b8b9-2a1cd0f84201" />
+</p>
+
+### Điểm mạnh: 
+
+* Cá nhân hóa dày và thông minh; “mở lên có nhạc đúng mood”.
+* Tốc độ thao tác nhanh; UX rõ ràng; tìm kiếm tốt.
+* Chia sẻ/cộng tác playlist, Blend giúp tăng tính cộng đồng – giữ chân người dùng.
+
+### Điểm yếu:
+
+* Nhiều tính năng → người mới đôi khi “ngợp”; cần thời gian làm quen để tận dụng hết.
+* Một số nội dung/yêu cầu bản quyền theo khu vực có thể hạn chế trải nghiệm (catalog, lời bài hát, v.v.).
 
 # 2.4. Báo cáo nghiên cứu thị trường
 
