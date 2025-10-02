@@ -142,16 +142,17 @@ Audiomack là ứng dụng nghe nhạc quốc tế, nổi bật ở mảng Hip-H
 ### Mô tả
 
 SoundCloud là nền tảng nhạc toàn cầu, đặc biệt cho nghệ sĩ indie và underground. Đây là nơi ra đời của nhiều bản hit từ các nghệ sĩ trẻ trước khi họ nổi tiếng.
+
 ### Điểm mạnh: 
 
 * Đầy đủ và đa dạng các chức năng cần có cho một app nghe nhạc.
-* Có chức năng tạo playlist nhanh gọn và hợp lý
-* Có các playlist sẵn có theo tâm trạng người nghe để dễ dàng lựa chọn.
+* UI nhanh chóng và tiện lợi, không rườm rà.
 
 ### Điểm yếu:
 
-* Chức năng nghe nhạc theo Mood vẫn chưa được đề cao, UI đẹp mắt nhưng nhiều chức năng khiến việc tìm kiếm và sử dụng có thể gây khó khăn ban đầu.
-* Playlist được tạo 1 cách cố định để lựa chọn nên vẫn còn hơi gò bó và gây sự nhàm chán về lâu dài.
+* Chức năng nghe nhạc theo Mood tích hợp kém, không tạo ra được playlist cụ thể.
+* Hệ thống gợi ý và cá nhân hóa playlist của SoundCloud kém hơn so với Spotify, Apple Music.
+* Người dùng miễn phí bị giới hạn thời lượng upload (tối đa 180 phút).
 
 ## Spotify: 
 
@@ -166,6 +167,7 @@ SoundCloud là nền tảng nhạc toàn cầu, đặc biệt cho nghệ sĩ ind
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/7335b613-34ff-472c-ac7e-c1c549a93584" />
   <img width="157" height="279" alt="image" src="https://github.com/user-attachments/assets/cb6b1a5a-9745-4972-90a0-6b6abaaa3bf1" />
 </p>
+
 ###  Mô tả
 
 Spotify là ứng dụng nghe nhạc hàng đầu thế giới, nổi bật với AI cá nhân hóa trải nghiệm người dùng. Người dùng được gợi ý playlist theo thói quen, thời điểm, và tâm trạng (mood). App có nhiều tính năng cộng đồng (Blend, Collaborative playlist, chia sẻ story).
