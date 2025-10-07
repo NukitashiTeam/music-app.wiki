@@ -1,5 +1,3 @@
-# MVP Features
-
 ## 1) Shortlist of candidate features
 - **F1. One‑tap “Play by Mood”** (Relax / Focus / Deadline / Cheerful / High‑energy)
 - **F2. Like / Dislike feedback loop** (học gu; re‑rank bài kế tiếp)
