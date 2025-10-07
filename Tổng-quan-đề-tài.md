@@ -1,5 +1,5 @@
 # **Tổng quan đề tài: Ứng dụng Nghe Nhạc Theo Mood**
-### *Lên mood – lên nhạc – lên năng lượng.*
+### Slogan: *Lên mood – lên nhạc – lên năng lượng.*
 
 ## 1. Mô tả về ý tưởng – Pain Point
 
