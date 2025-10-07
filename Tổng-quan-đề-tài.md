@@ -73,6 +73,19 @@ Hiện nay, đa số ứng dụng nghe nhạc (Spotify, ZingMP3, Nhaccuatui) đ�
 
 Ứng dụng giúp tạo playlist tự động theo mood, kết hợp cùng tính năng like/dislike để cá nhân hóa dần. Người dùng chỉ cần một thao tác đơn giản nhưng nhận lại trải nghiệm nghe nhạc phù hợp, mới mẻ và tiện lợi.
 
+## Purpose
+Giải quyết **choice overload** và thiếu **cá nhân hóa** trong nghe nhạc hằng ngày của người trẻ: chỉ cần chọn *mood/ngữ cảnh*, hệ thống tự động tạo playlist phù hợp và học dần gu cá nhân qua **like/dislike**, giúp **tiết kiệm thời gian** nhưng vẫn giữ trải nghiệm **mới mẻ, đúng gu**.
+
+## Project Goals (SMART)
+* **MVP (0–2 tháng):** Chọn mood → tạo playlist tự động; like/dislike; lưu lịch sử; UI/UX một-chạm.
+* **Thí điểm người dùng (2–4 tháng):** **50–100** user thử; **DAU 20–30**; **Retention ≥ 35% (D7), ≥ 15% (D30)**.
+* **Hiệu năng & độ mượt:** Tạo playlist **< 1.5s**; cold start **< 3s**; crash-free **> 98%**.
+* **Cá nhân hóa & tươi mới nội dung:** ≥ **40%** user dùng like/dislike mỗi tuần; mỗi playlist có **10–20%** bài mới “đúng gu”; hạn chế lặp top-20 trong phiên.
+* **Mức độ sử dụng:** **20–30 phút/phiên**, **1–2 phiên/ngày**; mỗi tài khoản **20–50** bài/tháng.
+* **Kênh tăng trưởng tối thiểu khả thi:** 2 hoạt động giới thiệu tại trường; **≥ 3** bài đăng MXH/tuần; thu thập **≥ 30** phản hồi/survey.
+* **Ràng buộc chi phí:** MVP **≤ $30** (domain/hosting demo); thí điểm hạ tầng **≤ $25/tháng** + marketing nhỏ **≈ $20**.
+
+
 # **Kết chương**
 
 Từ những vấn đề thực tế khi nghe nhạc – tốn thời gian chọn bài, playlist nhàm chán, chưa thực sự cá nhân hóa – đề tài đã chỉ ra sự cần thiết của một ứng dụng nghe nhạc thông minh, gọn nhẹ và hướng đến sinh viên, người trẻ.
