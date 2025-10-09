@@ -1,6 +1,7 @@
 ## 1) Danh sách tính năng
+
 - **F1. Một‑chạm “Phát theo Mood”** (Relax / Focus / Deadline / Cheerful / High‑energy)
-- **F2. Vòng phản hồi Thích/Không thích** (học gu nhẹ; sắp xếp lại bài kế tiếp)
+- **F2. Tạo playlist cá nhân trong lúc trải nghiệm** (Tạo ngẫu nhiên hoặc chọn trong playlist ngẫu nhiên)
 - **F3. Preset ngữ cảnh → mood** (Học bài / Deadline / Thư giãn tối / Đi lại‑Gym)
 - **F4. Khởi động nhanh** (mở app → Tiếp tục mood gần nhất / mood gợi ý)
 
@@ -10,7 +11,7 @@
 | ID | Tính năng | Ảnh hưởng | Nỗ lực | Ô | Lý do (Ảnh hưởng) | Lý do (Nỗ lực) |
 |----|-----------|:--------:|:-----:|:--:|-------------------|----------------|
 | F1 | Một‑chạm Phát theo Mood | H | M | Q2 | Giải **quá tải lựa chọn** (Problem 1.1), khớp **Giá trị 3.2**, mục tiêu “một‑chạm” | Map mood→track + luồng phát; không cần ML nặng |
-| F2 | Thích/Không thích | H | M | Q2 | **56,4% rất muốn** (Nghiên cứu 2.1.2); đặt nền cá nhân hoá | Lưu event + tái xếp hạng heuristic nhẹ |
+| F2 | Tạo playlist cá nhân | H | M | Q2 | **56,4% rất muốn** (Nghiên cứu 2.1.2); đặt nền cá nhân hoá | Lưu event + tái xếp hạng heuristic nhẹ |
 | F3 | Preset ngữ cảnh → mood | M | L | Q1 | Phù hợp bối cảnh sinh viên | UX preset + map luật tĩnh |
 | F4 | Khởi động nhanh | H | L | Q1 | Giảm **time‑to‑music**, tăng dùng lại | Lưu trạng thái cục bộ + nút “Tiếp tục” |
 
