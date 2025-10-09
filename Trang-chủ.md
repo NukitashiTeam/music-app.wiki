@@ -5,7 +5,7 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎵 T�
 Ứng dụng Nghe Nhạc Theo Mood ra đời nhằm giải quyết một vấn đề quen thuộc nhưng thường bị bỏ qua:
 👉 Làm sao để nghe nhạc phù hợp với cảm xúc hiện tại, giúp thư giãn, tập trung, hoặc vui vẻ mà không phải mất công tìm kiếm từng bài hát một cách thủ công.
 
-📑 Nội dung chính
+## 📑 Nội dung chính
 ### Tổng quan đề tài
 Giới thiệu pain point, mục tiêu, đối tượng sử dụng và core feature.
 
@@ -32,7 +32,7 @@ Sau khi thảo luận, nhóm đã quyết định chọn ra các MVP features ch
 ### User Flow Cho chức năng MVP
 Nhóm đã vẽ User Flow chi tiết tương ứng với các MVP features.
 
-# 🗺️ Roadmap phát triển (Sơ lược)
+## 🗺️ Roadmap phát triển (Sơ lược)
 
 Phiên bản 1: Lựa chọn playlist theo mood thủ công.
 
@@ -42,7 +42,7 @@ Phiên bản 3: Đồng bộ lịch sử nghe & playlist trên cloud.
 
 Phiên bản 4: Tích hợp đề xuất nhạc nhóm & chia sẻ trải nghiệm mood nhạc.
 
-👨‍💻 Đóng góp
+## 👨‍💻 Đóng góp
 Bạn có thể tham gia đóng góp cho dự án bằng cách:
 
 Tạo issue báo bug / đề xuất tính năng.
