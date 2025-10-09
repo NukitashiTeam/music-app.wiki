@@ -4,6 +4,7 @@
 - **F2. Tạo playlist cá nhân trong lúc trải nghiệm** (Tạo ngẫu nhiên hoặc chọn trong playlist ngẫu nhiên)
 - **F3. Preset ngữ cảnh → mood** (Học bài / Deadline / Thư giãn tối / Đi lại‑Gym)
 - **F4. Khởi động nhanh** (mở app → Tiếp tục mood gần nhất / mood gợi ý)
+- **F5. Đăng nhập - đăng ký** 
 
 ## 2) Ma trận Ảnh hưởng–Nỗ lực (H/M/L) & ưu tiên
 **4 ô**: Q1 Nhanh‑gọn (H;L) · Q2 Cược lớn (H;H) · Q3 Lấp chỗ trống (L;L) · Q4 Để sau (L;H)
@@ -14,14 +15,15 @@
 | F2 | Tạo playlist cá nhân | H | M | Q2 | **56,4% rất muốn** (Nghiên cứu 2.1.2); đặt nền cá nhân hoá | Lưu event + tái xếp hạng heuristic nhẹ |
 | F3 | Preset ngữ cảnh → mood | M | L | Q1 | Phù hợp bối cảnh sinh viên | UX preset + map luật tĩnh |
 | F4 | Khởi động nhanh | H | L | Q1 | Giảm **time‑to‑music**, tăng dùng lại | Lưu trạng thái cục bộ + nút “Tiếp tục” |
+| F5 | Đăng nhập - Đăng ký | H | H | Q1 | Cần thiết trong mọi app hiện đại | Tăng tính cá nhân, kết nối cho người dùng |
 
-**Ưu tiên (P1→P3):** **P1:** F1, F4 · **P2:** F2 · **P3:** F3
+**Ưu tiên (P1→P3):** **P1:** F1, F4, F5 · **P2:** F2 · **P3:** F3
 
 ---
 
 ## 3) Vì sao chọn cho **MVP**
-- **Trúng “pain” gốc**: F1+F4 → "mở app là có nhạc đúng mood" (Problem 1.1, Giá trị 3.2)
-- **Cá nhân hoá tối thiểu khả thi**: F2 (dựa trên insight **56,4%**)
+- **Trúng “pain” gốc**: F1+F4→ "mở app là có nhạc đúng mood" (Problem 1.1, Giá trị 3.2)
+- **Cá nhân hoá tối thiểu khả thi**: F2+F5 (dựa trên insight **56,4%**)
 - **Hợp năng lực nhóm 4 SV**: F1–F4 đều **nỗ lực L–M**, không phụ thuộc dịch vụ đắt đỏ
 
 ---
@@ -61,6 +63,7 @@
 |----|:---------:|:--------------------:|-------|
 | F1 | 5 | 2 | Làm trước |
 | F4 | 4 | 1 | Làm trước |
+| F5 | 4 | 1 | Làm trước |
 | F2 | 5 | 3 | Tiếp theo |
 | F3 | 3 | 1 | Bổ sung nhanh |
 
