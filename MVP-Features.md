@@ -1,90 +1,73 @@
-## 1) Shortlist of candidate features
-- **F1. One‑tap “Play by Mood”** (Relax / Focus / Deadline / Cheerful / High‑energy)
-- **F2. Like / Dislike feedback loop** (học gu; re‑rank bài kế tiếp)
-- **F3. Context presets** (Study / Deadline / Evening Relax / Commute–Gym) → auto map sang mood
-- **F4. Quick Start** (mở app → Continue last mood / best next mood)
-- **F5. History & simple persistence** (recent moods, last 3 playlists)
-- **F6. Small‑group share (basic link)** *(nice‑to‑have; có thể trượt sang pilot)*
+## 1) Danh sách tính năng
+- **F1. Một‑chạm “Phát theo Mood”** (Relax / Focus / Deadline / Cheerful / High‑energy)
+- **F2. Vòng phản hồi Thích/Không thích** (học gu nhẹ; sắp xếp lại bài kế tiếp)
+- **F3. Preset ngữ cảnh → mood** (Học bài / Deadline / Thư giãn tối / Đi lại‑Gym)
+- **F4. Khởi động nhanh** (mở app → Tiếp tục mood gần nhất / mood gợi ý)
 
-> Scope guard: dùng catalog demo/miễn phí; ưu tiên **UX + vòng phản hồi** phù hợp **Costs 8.1–8.2**.
+## 2) Ma trận Ảnh hưởng–Nỗ lực (H/M/L) & ưu tiên
+**4 ô**: Q1 Nhanh‑gọn (H;L) · Q2 Cược lớn (H;H) · Q3 Lấp chỗ trống (L;L) · Q4 Để sau (L;H)
 
----
+| ID | Tính năng | Ảnh hưởng | Nỗ lực | Ô | Lý do (Ảnh hưởng) | Lý do (Nỗ lực) |
+|----|-----------|:--------:|:-----:|:--:|-------------------|----------------|
+| F1 | Một‑chạm Phát theo Mood | H | M | Q2 | Giải **quá tải lựa chọn** (Problem 1.1), khớp **Giá trị 3.2**, mục tiêu “một‑chạm” | Map mood→track + luồng phát; không cần ML nặng |
+| F2 | Thích/Không thích | H | M | Q2 | **56,4% rất muốn** (Nghiên cứu 2.1.2); đặt nền cá nhân hoá | Lưu event + tái xếp hạng heuristic nhẹ |
+| F3 | Preset ngữ cảnh → mood | M | L | Q1 | Phù hợp bối cảnh sinh viên | UX preset + map luật tĩnh |
+| F4 | Khởi động nhanh | H | L | Q1 | Giảm **time‑to‑music**, tăng dùng lại | Lưu trạng thái cục bộ + nút “Tiếp tục” |
 
-## 2) Impact–Effort Matrix (H/M/L) & priority
-
-**Quadrants**: Q1 Quick Wins (H,I; L,E) · Q2 Big Bets (H,H) · Q3 Fill‑ins (L,L) · Q4 Later (L,H)
-
-| ID | Feature | Impact | Effort | Quadrant | Why (Impact) | Why (Effort) |
-|----|---------|:------:|:------:|:--------:|--------------|--------------|
-| F1 | One‑tap Play by Mood | H | M | Q2 | Giải **choice overload** (Problem 1.1), khớp **Value 3.2**, SMART “UI/UX một‑chạm”, gap của app Việt | Map mood→tracks + luồng phát; không cần ML nặng ở MVP |
-| F2 | Like/Dislike feedback | H | M | Q2 | 56.4% **rất muốn** (Research 2.1.2); nền tảng **cá nhân hóa** (Value 3.1; Goal ≥40% dùng/tuần) | Lưu event + heuristic re‑rank nhẹ |
-| F3 | Context presets→mood | M | L | Q1 | Phù hợp **Solution 2.4** (ngữ cảnh sinh viên) | UX preset + rule map tĩnh |
-| F4 | Quick Start (resume/auto) | H | L | Q1 | Tối ưu **time‑to‑music**; hỗ trợ DAU/Retention | Lưu trạng thái + nút resume |
-| F5 | History & persistence | M | L | Q1 | Quay lại playlist hợp mood → tăng D7/D30 | Lưu 3–5 bản ghi gần nhất |
-| F6 | Share playlist (link) | M | M/H | Q2/Q4 | Có ích cho viral nhưng **không cốt lõi** (2.1.3) | Hạ tầng link/share + rủi ro bản quyền |
-
-**Priority (P1→P4):** **P1:** F1, F4 · **P2:** F2, F3 · **P3:** F5 · **P4 (nice‑to‑have):** F6
+**Ưu tiên (P1→P3):** **P1:** F1, F4 · **P2:** F2 · **P3:** F3
 
 ---
 
-## 3) Why these for **MVP**
-- **Đánh đúng Pain gốc**: F1+F4 → "mở app là có nhạc đúng mood" (Problem 1.1, Value 3.2)
-- **Cá nhân hóa tối thiểu khả thi**: F2 theo insight **56.4%** (Solution 2.2; Value 3.1)
-- **Bám bối cảnh sinh viên**: F3 (Study/Deadline/Evening/Commute) liên kết Channel 7.x
-- **Khả thi trong chi phí/thời gian**: F1–F5 **L–M effort**, khớp **Costs 8.1–8.2** & **SMART**
+## 3) Vì sao chọn cho **MVP**
+- **Trúng “pain” gốc**: F1+F4 → "mở app là có nhạc đúng mood" (Problem 1.1, Giá trị 3.2)
+- **Cá nhân hoá tối thiểu khả thi**: F2 (dựa trên insight **56,4%**)
+- **Hợp năng lực nhóm 4 SV**: F1–F4 đều **nỗ lực L–M**, không phụ thuộc dịch vụ đắt đỏ
 
 ---
 
-## 4) Acceptance Criteria
-**F1 – One‑tap Play by Mood**
-- [ ] Chọn ≥1 trong 5 mood mặc định → phát **< 1.5s**
+## 4) Tiêu chí chấp nhận (Acceptance Criteria)
+**F1 – Một‑chạm Phát theo Mood**
+- [ ] Chọn ≥1 trong 5 mood mặc định → bắt đầu phát **< 1,5s**
 - [ ] 10–20 bài/playlist; **10–20%** bài mới so với lần trước (tránh lặp top‑20)
-- [ ] Cold start **< 3s**; crash‑free **> 98%**
+- [ ] Cold start **< 3s**; không crash **> 98%** (khi demo)
 
-**F4 – Quick Start**
-- [ ] Mở app hiển thị **Continue last mood**
-- [ ] 80% luồng thử nghiệm bắt đầu phát **≤ 2** thao tác
+**F4 – Khởi động nhanh**
+- [ ] Mở app hiển thị **Tiếp tục mood gần nhất**
+- [ ] 80% ca thử nghiệm phát nhạc **≤ 2** thao tác
 
-**F2 – Like/Dislike**
-- [ ] Nút 👍/👎 1 chạm trên player
-- [ ] Sau 5–10 tương tác → re‑rank thay đổi (skip↓, like‑rate↑)
-- [ ] ≥ 40% user dùng ≥1 lần/tuần (pilot)
+**F2 – Thích/Không thích**
+- [ ] Nút 👍/👎 một chạm trên trình phát
+- [ ] Sau 5–10 tương tác → danh sách gợi ý thay đổi (skip↓, like‑rate↑)
 
-**F3 – Context presets**
+**F3 – Preset ngữ cảnh**
 - [ ] ≥ 4 preset: Study / Deadline / Evening Relax / Commute‑Gym
-- [ ] Chọn preset → auto map sang mood và phát **< 1.5s**
-
-**F5 – History**
-- [ ] Lưu ≥ 3 playlist/mood gần nhất
-- [ ] Resume mục lịch sử **≤ 2** thao tác
+- [ ] Chọn preset → auto map sang mood và phát **< 1,5s**
 
 ---
 
-## 5) Out‑of‑scope (MVP)
-- ML phức tạp (embedding/sequence)
-- Share/collab nâng cao (Blend‑style)
-- License nhạc thương mại (dùng demo/free catalog)
+## 5) Phạm vi **không** làm trong MVP (Out‑of‑scope)
+- Mô hình ML phức tạp (embedding/sequence)
+- Tính năng chia sẻ/hợp tác
+- Bản quyền nhạc thương mại (chỉ dùng catalog demo/free)
 
 ---
 
-## 6) Simple scoring sheet (backlog grooming)
-**Impact (0–5)** = Value to user (0–2) + Differentiation vs VN apps (0–2) + Metric lift (0–1)  
-**Effort (0–5)** = Backend (0–2) + Client UX (0–2) + Data/Legal (0–1)
+## 6) Bảng điểm đơn giản (groom backlog)
+**Ảnh hưởng (0–5)** = Giá trị cho người dùng (0–2) + Khác biệt so với app VN (0–2) + Nâng KPI (0–1)  
+**Nỗ lực (0–5)** = Backend (0–2) + UX phía client (0–2) + Dữ liệu/Pháp lý (0–1)
 
-| ID | Impact | Effort (lower better) | Hint |
-|----|:------:|:---------------------:|------|
-| F1 | 5 | 2 | Do first |
-| F4 | 4 | 1 | Do first |
-| F2 | 5 | 3 | Next |
-| F3 | 3 | 1 | Quick add |
-| F5 | 3 | 1 | Quick add |
-| F6 | 3 | 4 | Later if buffer |
+| ID | Ảnh hưởng | Nỗ lực (thấp là tốt) | Gợi ý |
+|----|:---------:|:--------------------:|-------|
+| F1 | 5 | 2 | Làm trước |
+| F4 | 4 | 1 | Làm trước |
+| F2 | 5 | 3 | Tiếp theo |
+| F3 | 3 | 1 | Bổ sung nhanh |
 
 ---
 
-## 7) Release plan (MVP → Pilot)
-- **Sprint 1**: F1, F4 skeleton, schema, demo catalog
-- **Sprint 2**: F2 feedback loop, F3 presets, telemetry DAU/Retention
-- **Sprint 3**: F5 history, polish, tối ưu hiệu năng đạt **< 1.5s**
+## 7) Kế hoạch phát hành (MVP → Demo lớp)
+- **Tuần 1**: Khung F1, F4; schema tối giản; tích hợp catalog demo
+- **Tuần 2**: Vòng phản hồi F2; preset F3; thu log cơ bản cho DAU/giữ chân (mức demo)
+- **Tuần 3**: Hoàn thiện UI; tối ưu hiệu năng đạt **< 1,5s**; kịch bản trình bày
 
-> Gate Pilot (50–100 users): đạt chỉ tiêu SMART; chạy 2 hoạt động tại trường + ≥ 3 bài MXH/tuần.
+> Mục tiêu demo: 20–30 người dùng thử (bạn cùng lớp); đạt chỉ tiêu thời gian phát và luồng thao tác.
