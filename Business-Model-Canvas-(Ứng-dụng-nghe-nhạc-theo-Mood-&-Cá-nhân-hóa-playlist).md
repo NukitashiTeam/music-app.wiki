@@ -126,7 +126,7 @@ Người dùng, đặc biệt là nhóm trẻ tuổi và thường xuyên nghe n
 
 * Người dùng có thể mở rộng gu nhạc mà không bị choáng ngợp bởi hàng ngàn bài hát ngoài kia.
 
-# 6. REVENUA
+# 6. METRICS
 
 ## 6.1. Người dùng hoạt động hàng ngày (DAU)
 
